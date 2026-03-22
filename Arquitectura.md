@@ -56,4 +56,4 @@ Define las entidades del sistema:
 - Permiso
 
 * Diagrama de relaciones del sistema
-Diagrama:
+Diagrama:https://github.com/Optimizapp/WIKI-Optimizapp/blob/main/diagrama%20de%20entidad-relacion.jpg?raw=true
