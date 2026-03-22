@@ -54,6 +54,6 @@ Define las entidades del sistema:
 - Comentario
 - Rol
 - Permiso
+## Diagrama de relaciones del sistema
 
-* Diagrama de relaciones del sistema
-[Diagrama de relaciones](https://raw.githubusercontent.com/Optimizapp/WIKI-Optimizapp/main/diagrama%20de%20entidad-relacion.jpg)
+![Diagrama de relaciones](https://raw.githubusercontent.com/Optimizapp/WIKI-Optimizapp/main/diagrama%20de%20entidad-relacion.jpg)
